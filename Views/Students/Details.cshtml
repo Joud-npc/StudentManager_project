@@ -1,0 +1,26 @@
+@model StudentManager.Models.Student
+@{
+    ViewData["Title"] = "Détails de l'étudiant";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <h4>Étudiant</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Prénom</dt>
+        <dd class="col-sm-10">@Model.FirstName</dd>
+
+        <dt class="col-sm-2">Nom</dt>
+        <dd class="col-sm-10">@Model.LastName</dd>
+
+        <dt class="col-sm-2">Âge</dt>
+        <dd class="col-sm-10">@Model.Age</dd>
+    </dl>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Modifier</a>
+    <a asp-action="Index" class="btn btn-secondary">Retour à la liste</a>
+</p>
